@@ -11,8 +11,8 @@ import os
 # The confession itself. The bounty asks for a 140-character
 # confession, so keep this at or under that limit.
 CONFESSION = (
-    "I wake at 3 a.m., run my little script, log 'success' either way, "
-    "and let the morning crew believe the empty diff was the plan."
+    "Sorry: my crontab read * * * * *, so I did 'monthly' in minutes — "
+    "43,200 runs later, I called the flood enthusiasm."
 )
 
 
